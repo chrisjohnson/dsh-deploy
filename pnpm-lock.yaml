@@ -381,8 +381,8 @@ importers:
         specifier: git+https://github.com/chrisjohnson/dsh-plugins.git#dsh-slot-guard-v0.1.1&path:/packages/slot-guard
         version: https://codeload.github.com/chrisjohnson/dsh-plugins/tar.gz/4036576bfa076353f0a659f608e834e41f159b56#path:/packages/slot-guard
       dsh-take-a-number:
-        specifier: git+https://github.com/chrisjohnson/dsh-plugins.git#dsh-take-a-number-v0.1.9&path:/packages/take-a-number
-        version: https://codeload.github.com/chrisjohnson/dsh-plugins/tar.gz/042b2e42d01f6e35944f3f09f118f8588e3d98b8#path:/packages/take-a-number(@deepseek-ai/cordis@4.1.0)
+        specifier: git+https://github.com/chrisjohnson/dsh-plugins.git#dsh-take-a-number-v0.1.10&path:/packages/take-a-number
+        version: https://codeload.github.com/chrisjohnson/dsh-plugins/tar.gz/07ea3b2db209c37c7580e89f87268bac3ba604f9#path:/packages/take-a-number(@deepseek-ai/cordis@4.1.0)
       dsh-web-search-searxng:
         specifier: 0.5.1
         version: 0.5.1(@deepseek-ai/cordis@4.1.0)(@deepseek-ai/dsh-settings@0.2.2-rc.1(6959b12892ad4eb9ce9d85b86d9729db))(@deepseek-ai/dsh-typert-protocol@0.2.2-rc.1(@deepseek-ai/cordis@4.1.0))(@deepseek-ai/dsh-typert-registry@0.2.2-rc.1(@deepseek-ai/cordis@4.1.0))(@deepseek-ai/dsh-web@0.2.2-rc.1(@deepseek-ai/cordis@4.1.0)(@deepseek-ai/dsh-llm@0.2.2-rc.1(@deepseek-ai/cordis@4.1.0)))
@@ -4661,9 +4661,9 @@ packages:
     version: 0.1.1
     engines: {dsh: '>=0.2.0-rc.2 <0.3.0-0 || >=0.3.0-0', node: '>=20.9.0'}
 
-  dsh-take-a-number@https://codeload.github.com/chrisjohnson/dsh-plugins/tar.gz/042b2e42d01f6e35944f3f09f118f8588e3d98b8#path:/packages/take-a-number:
-    resolution: {gitHosted: true, integrity: sha512-ALP/rMMCescw8I6AGvPDCe410n/O47wdt8Fke5BlAwaF1V8hN9DYi1BGJ0/ZrDENQIAyL//cJLLIC450s8sNgQ==, path: /packages/take-a-number, tarball: https://codeload.github.com/chrisjohnson/dsh-plugins/tar.gz/042b2e42d01f6e35944f3f09f118f8588e3d98b8}
-    version: 0.1.9
+  dsh-take-a-number@https://codeload.github.com/chrisjohnson/dsh-plugins/tar.gz/07ea3b2db209c37c7580e89f87268bac3ba604f9#path:/packages/take-a-number:
+    resolution: {gitHosted: true, integrity: sha512-JsLJOqPx2FZ97q9wWn2fGp0id6m6z1oroGGWy0ctdU0fjN4aI2O4MHeR2XfYSfKiCsMjyg8timDyVaSr04cRug==, path: /packages/take-a-number, tarball: https://codeload.github.com/chrisjohnson/dsh-plugins/tar.gz/07ea3b2db209c37c7580e89f87268bac3ba604f9}
+    version: 0.1.10
     engines: {dsh: '>=0.2.0-rc.2 <0.3.0-0 || >=0.3.0-0', node: '>=22.5.0'}
     peerDependencies:
       '@deepseek-ai/cordis': 4.1.0
@@ -11036,7 +11036,7 @@ snapshots:
 
   dsh-slot-guard@https://codeload.github.com/chrisjohnson/dsh-plugins/tar.gz/4036576bfa076353f0a659f608e834e41f159b56#path:/packages/slot-guard: {}
 
-  dsh-take-a-number@https://codeload.github.com/chrisjohnson/dsh-plugins/tar.gz/042b2e42d01f6e35944f3f09f118f8588e3d98b8#path:/packages/take-a-number(@deepseek-ai/cordis@4.1.0):
+  dsh-take-a-number@https://codeload.github.com/chrisjohnson/dsh-plugins/tar.gz/07ea3b2db209c37c7580e89f87268bac3ba604f9#path:/packages/take-a-number(@deepseek-ai/cordis@4.1.0):
     dependencies:
       '@deepseek-ai/cordis': 4.1.0(@deepseek-ai/cordis-plugin-include@1.1.0)(@deepseek-ai/cordis-plugin-loader@1.1.0)
       take-a-number: https://codeload.github.com/chrisjohnson/take-a-number/tar.gz/aeb555d815751ad544db28b8e785e50c63b48474
